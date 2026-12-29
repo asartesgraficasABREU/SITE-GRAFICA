@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AS Artes Gráficas - Criando coisas, imprimindo qualidade!</title>
+<style>
+  :root { --rosa:#e6197d; --amarelo:#ffc800; --azul:#0a84d6; --preto:#0b0b0d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Arial, Helvetica, sans-serif; background:var(--preto); color:#fff; line-height:1.5; }
+  header { text-align:center; padding:40px 20px 30px; background:linear-gradient(180deg,#000,#16161a); border-bottom:6px solid var(--rosa); }
+  header h1 { font-size:2.6rem; letter-spacing:2px; }
+  header h1 span { color:var(--amarelo); display:block; font-size:1.4rem; letter-spacing:6px; }
+  header p { margin-top:10px; color:#ddd; }
+  .btn { display:inline-block; margin-top:20px; padding:14px 28px; background:var(--rosa); color:#fff; text-decoration:none; font-weight:bold; border-radius:30px; }
+  .btn:hover { background:var(--amarelo); color:#000; }
+  section { max-width:1000px; margin:0 auto; padding:40px 20px; }
+  h2 { color:var(--amarelo); margin-bottom:20px; text-align:center; }
+  .grade { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+  .card { background:#17171c; border:2px solid var(--rosa); border-radius:14px; padding:20px; }
+  .card h3 { color:var(--rosa); margin-bottom:10px; }
+  .card ul { list-style:none; }
+  .card li { padding:6px 0; border-bottom:1px dashed #333; display:flex; justify-content:space-between; gap:10px; }
+  .card li b { color:var(--amarelo); white-space:nowrap; }
+  .obs { font-size:0.85rem; color:#aaa; margin-top:10px; }
+  footer { text-align:center; padding:30px 20px; background:#000; border-top:6px solid var(--azul); }
+  footer a { color:var(--amarelo); }
+  .whats { position:fixed; right:18px; bottom:18px; background:#25d366; color:#fff; padding:14px 20px; border-radius:40px; text-decoration:none; font-weight:bold; box-shadow:0 4px 12px rgba(0,0,0,.5); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>AS <span>ARTES GRÁFICAS</span></h1>
+  <p>Criando coisas, imprimindo qualidade!</p>
+  <a class="btn" href="https://wa.me/5581988147019?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento.">Peça pelo WhatsApp</a>
+</header>
+
+<section>
+  <h2>Nossos serviços e preços</h2>
+  <div class="grade">
+
+    <div class="card">
+      <h3>Panfletos em ofício</h3>
+      <ul>
+        <li>20 unidades <b>R$ 15,00</b></li>
+        <li>50 unidades <b>R$ 31,00</b></li>
+        <li>100 unidades <b>R$ 55,00</b></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Panfletos Gloss</h3>
+      <ul>
+        <li>20 unidades <b>R$ 22,25</b></li>
+        <li>50 unidades <b>R$ 56,25</b></li>
+        <li>60 unidades <b>R$ 67,50</b></li>
+        <li>70 unidades <b>R$ 78,75</b></li>
+        <li>80 unidades <b>R$ 90,00</b></li>
+        <li>90 unidades <b>R$ 101,25</b></li>
+        <li>100 unidades <b>R$ 112,25</b></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Folha adesiva com corte</h3>
+      <ul>
+        <li>3x4 (24 adesivos) <b>R$ 8,00</b></li>
+        <li>4x4 (20 adesivos) <b>R$ 8,00</b></li>
+        <li>5x5 (12 adesivos) <b>R$ 8,00</b></li>
+      </ul>
+      <p class="obs">Preço por folha.</p>
+    </div>
+
+    <div class="card">
+      <h3>Cartão de visita / fidelidade</h3>
+      <ul>
+        <li>20 un. cartão / foto <b>R$ 16 / R$ 19</b></li>
+        <li>50 un. cartão / foto <b>R$ 33 / R$ 38</b></li>
+        <li>100 un. cartão / foto <b>R$ 48 / R$ 53</b></li>
+      </ul>
+      <p class="obs">Frente. Outras quantidades: peça orçamento.</p>
+    </div>
+
+    <div class="card">
+      <h3>Caderno de louvores A5</h3>
+      <ul>
+        <li>10 músicas com marcação <b>R$ 36,00</b></li>
+        <li>10 músicas sem marcação <b>R$ 31,00</b></li>
+        <li>5 músicas com marcação <b>R$ 23,50</b></li>
+        <li>5 músicas sem marcação <b>R$ 21,00</b></li>
+      </ul>
+      <p class="obs">Espiral wire-o. Desconto a partir de 10 unidades.</p>
+    </div>
+
+    <div class="card">
+      <h3>Design e criação</h3>
+      <ul>
+        <li>Criação de artes</li>
+        <li>Artes para redes sociais</li>
+        <li>QR Code personalizado</li>
+        <li>Convite digital</li>
+      </ul>
+      <p class="obs">Peça seu orçamento pelo WhatsApp.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p><b>AS Artes Gráficas</b></p>
+  <p>WhatsApp: (81) 9 8814-7019</p>
+  <p>Instagram: <a href="https://instagram.com/asartesgraficas">@asartesgraficas</a></p>
+</footer>
+
+<a class="whats" href="https://wa.me/5581988147019">WhatsApp</a>
+
+</body>
+</html>
